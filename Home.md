@@ -1,6 +1,6 @@
 **Popsql** is a library eliminating the need for magic SQL strings in your code.
 
-Currently we are still doing active development, but the basic idea is that magic strings are evil, and that writing high-performance database-driven applications is nearly impossible using common frameworks like the Entity Framework. This leads to the need to resort to raw SQL to control the underlying database calls yourself. **Popsql** is an attempt to create a fluent API for representing these SQL statements in such a way that you have control over the output while keep your code as maintainable as possible.
+Currently we are still doing active development, but the basic idea is that magic strings are evil, and that writing high-performance database-driven applications is nearly impossible using common frameworks like the Entity Framework. This leads to the need to resort to raw SQL to control the underlying database calls yourself. **Popsql** is an attempt to create a fluent API for representing these SQL statements in such a way that you have control over the output while keeping your code as maintainable as possible.
 
 To give a sneak preview of where things are going:
 
