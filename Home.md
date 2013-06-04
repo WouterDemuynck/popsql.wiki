@@ -2,13 +2,15 @@
 
 Currently we are still doing active development, but the basic idea is that magic strings are evil, and that writing high-performance database-driven applications is nearly impossible using common frameworks like the Entity Framework. This leads to the need to resort to raw SQL to control the underlying database calls yourself. **Popsql** is an attempt to create a fluent API for representing these SQL statements in such a way that you have control over the output while keeping your code as maintainable as possible.
 
-To give a sneak preview of where things are going:
+To give a sneak preview of where things are going (these are working examples):
 
 ```csharp
-    // SELECT [Id], [UserName], [Email] FROM [Users]
+    // SELECT [Id], [UserName], [Email], [Age] FROM [Users] WHERE ([Age] >= 30)
     var sql = Sql
         .Select("Id", "UserName", "Email")
-        .From("Users");
+        .From("Users")
+        .Where(SqlExpression.GreaterThanOrEqual("Age", 30))
+        .ToSql();
 
     // INSERT INTO [Users] ([Id], [UserName], [Email]) VALUES (@Id, @UserName, @Email)
     var sql = Sql
@@ -17,17 +19,22 @@ To give a sneak preview of where things are going:
         .Values(
             "Id" + SqlConstant.Null, 
             "UserName" + (SqlConstant)"Wouter", 
-            "Email" + (SqlConstant)"mail@popsql.local");
+            "Email" + (SqlConstant)"mail@popsql.local")
+        .ToSql();
 
-    // UPDATE [Users] SET [UserName] = "Wouter"
+    // UPDATE [Users] SET [UserName] = "Wouter" WHERE ([Id] = 5)
     var sql = Sql
         .Update("Users")
-        .Set("UserName", "Wouter");
+        .Set("UserName", "Wouter")
+        .Where(SqlExpression.Equal("Id", 5)
+        .ToSql();
 
-    // DELETE FROM [Users]
+    // DELETE FROM [Users] WHERE ([Age] > 30)
     var sql = Sql
         .Delete()
-        .From("Users");
+        .From("Users")
+        .Where(SqlExpression.GreaterThan("Age", 30))
+        .ToSql();
 ```
 
 This counts as the documentation for now, but stay tuned for more information! If you want to play around with the API, feel free to check out the NuGet package at https://www.nuget.org/packages/popsql/!
