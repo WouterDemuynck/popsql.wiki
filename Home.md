@@ -22,7 +22,7 @@ To give a sneak preview of where things are going (these are working examples):
             "Email" + (SqlConstant)"mail@popsql.local")
         .ToSql();
 
-    // UPDATE [Users] SET [UserName] = "Wouter" WHERE ([Id] = 5)
+    // UPDATE [Users] SET [UserName] = 'Wouter' WHERE ([Id] = 5)
     var sql = Sql
         .Update("Users")
         .Set("UserName", "Wouter")
