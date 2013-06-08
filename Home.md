@@ -5,11 +5,13 @@ Currently we are still doing active development, but the basic idea is that magi
 To give a sneak preview of where things are going (these are working examples):
 
 ```csharp
-    // SELECT [Id], [UserName], [Email], [Age] FROM [Users] WHERE ([Age] >= 30)
+    // SELECT [Id], [UserName], [Email], [Age] FROM [Users] WHERE ([Age] >= 30) ORDER BY [Id] DESC, [Name] ASC
     var sql = Sql
         .Select("Id", "UserName", "Email")
         .From("Users")
         .Where(SqlExpression.GreaterThanOrEqual("Age", 30))
+        .OrderBy("Id", SqlSortOrder.Descending)
+        .OrderBy("Name")
         .ToSql();
 
     // INSERT INTO [Users] ([Id], [UserName], [Email]) VALUES (@Id, @UserName, @Email)
