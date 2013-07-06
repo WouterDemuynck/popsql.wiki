@@ -14,7 +14,6 @@ To give a sneak preview of where things are going (these are working examples):
         .OrderBy("Name")
         .ToSql();
 
-```csharp
     // SELECT [u].[Id], [u].[UserName], [p].[Email], [p].[Age] 
     // FROM [Users] [u]
     // LEFT JOIN [Profiles] [p] ON ([u].[Id] = [p].[UserId])
