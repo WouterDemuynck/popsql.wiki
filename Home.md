@@ -7,11 +7,28 @@ To give a sneak preview of where things are going (these are working examples):
 ```csharp
     // SELECT [Id], [UserName], [Email], [Age] FROM [Users] WHERE ([Age] >= 30) ORDER BY [Id] DESC, [Name] ASC
     var sql = Sql
-        .Select("Id", "UserName", "Email")
+        .Select("Id", "UserName", "Email", "Age")
         .From("Users")
         .Where(SqlExpression.GreaterThanOrEqual("Age", 30))
         .OrderBy("Id", SqlSortOrder.Descending)
         .OrderBy("Name")
+        .ToSql();
+
+```csharp
+    // SELECT [u].[Id], [u].[UserName], [p].[Email], [p].[Age] 
+    // FROM [Users] [u]
+    // LEFT JOIN [Profiles] [p] ON ([u].[Id] = [p].[UserId])
+    // WHERE ([p].[Age] >= 30) 
+    // ORDER BY [u].[Id] DESC, [u].[Name] ASC
+    SqlTable u = new SqlTable("Users", "u");
+    SqlTable p = new SqlTable("Profiles", "p");
+    var sql = Sql
+        .Select(u + "Id", u + "UserName", p + "Email", p + "Age")
+        .From(u)
+        .LeftJoin(p, SqlExpression.Equal(u + "Id", p + "UserId"))
+        .Where(SqlExpression.GreaterThanOrEqual(p + "Age", 30))
+        .OrderBy(u + "Id", SqlSortOrder.Descending)
+        .OrderBy(p + "Name")
         .ToSql();
 
     // INSERT INTO [Users] ([Id], [UserName], [Email]) VALUES (@Id, @UserName, @Email)
