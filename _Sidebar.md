@@ -4,5 +4,6 @@
 
 ### Getting Started
 * [Installation](Installation)
+* [Quick Tour](Quick Tour)
 
 ### Writing Queries
