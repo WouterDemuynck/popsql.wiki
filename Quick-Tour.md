@@ -44,7 +44,8 @@ var sql = Sql
 ```
 Resulting in the following SQL:
 ```sql
-INSERT INTO [Post] ([Title], [Content], [CreatedBy]) VALUES ('Hello World!', '<p>I hope I didn''t brain my damage.</p>', 42)
+INSERT INTO [Post] ([Title], [Content], [CreatedBy]) 
+VALUES ('Hello World!', '<p>I hope I didn''t brain my damage.</p>', 42)
 ```
 
 ## Writing UPDATE Statements
