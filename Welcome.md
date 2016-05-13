@@ -1,4 +1,3 @@
-# Popsql #
 Popsql (pronounced 'popsicle') is a library eliminating the need for magic SQL strings in your code. It works by providing an API that allows you to build complex SQL expression trees from code and later render them into valid SQL text that goes right into your **ADO.NET** code or your favorite micro-ORM.
 
 ## License ##
