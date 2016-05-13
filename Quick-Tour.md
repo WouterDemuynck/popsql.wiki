@@ -8,6 +8,7 @@ The `Popsql.dll` assembly is referenced from your project using [NuGet](https://
 | `Popsql.Text`     | Contains support classes for writing SQL text out of Popsql expression trees.
 | `Popsql.Visitors` | Contains support classes for traversing Popsql expression trees.
 | `Popsql.Grammar`  | Contains support interfaces for providing the fluent interface of the Popsql framework.
+| `Popsql.Dialects` | Provides support for dialects of the SQL language as used by different database servers.
 
 In most cases, importing the `Popsql` namespace is enough to start working with Popsql:
 ```csharp
@@ -56,7 +57,7 @@ var sql = Sql
     .Go();
 ```
 Which generates this SQL:
-``sql
+```sql
 UPDATE [Post] SET [Title] = 'Beer. Now there's a temporary solution.' WHERE [Id] = 42
 ```
 
@@ -65,6 +66,7 @@ Notice that we used a `WHERE` clause in the previous example. To provide the pre
 ## Writing DELETE Statements
 The final example in this quick tour is about deleting a blog post. Again, the `Sql` class provides your entry point ad from then on you can follow the natural grammar of SQL.  
 Let's see if we can create a query for deleting a blog post:
+
 ```csharp
 var sql = Sql
     .Delete()
@@ -73,6 +75,7 @@ var sql = Sql
     .ToSql();
 ```
 Resulting in the following SQL:
+
 ```sql
 DELETE FROM [Post] WHERE [Id] = 42
 ```
