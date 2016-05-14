@@ -3,3 +3,8 @@ You can just add a reference to Popsql from [NuGet](https://www.nuget.org/packag
 ```powershell
 Install-Package popsql
 ```
+
+Alternatively, you can also install from the NuGet command line.
+```bat
+nuget install popsql
+```
