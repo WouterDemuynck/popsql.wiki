@@ -7,9 +7,10 @@
 * [Quick Tour](Quick Tour)
 
 ### Advanced Topics
-* [Order By](Order By)
-* [Group By](Group By)
-* [Multi-row Insert](Multi-row Insert)
+* [Joins](Joins)
+* [Sorting](Sorting)
+* [Grouping](Grouping)
 * [Subqueries](Subqueries)
 * [Expressions](Expressions)
+* [Multi-row Insert](Multi-row Insert)
 * [ADO.NET Commands](ADO.NET Commands)
