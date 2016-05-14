@@ -66,6 +66,7 @@ Notice that we used a `WHERE` clause in the previous example. To provide the pre
 
 ## Writing DELETE Statements
 The final example in this quick tour is about deleting a blog post. Again, the `Sql` class provides your entry point ad from then on you can follow the natural grammar of SQL.  
+  
 Let's see if we can create a query for deleting a blog post:
 
 ```csharp
