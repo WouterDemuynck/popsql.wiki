@@ -6,4 +6,10 @@
 * [Installation](Installation)
 * [Quick Tour](Quick Tour)
 
-### Writing Queries
+### Advanced Topics
+* [Order By](Order By)
+* [Group By](Group By)
+* [Multi-row Insert](Multi-row Insert)
+* [Subqueries](Subqueries)
+* [Expressions](Expressions)
+* [ADO.NET Commands](ADO.NET Commands)
