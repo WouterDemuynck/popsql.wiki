@@ -1,6 +1,7 @@
 [Home](Home)  
 [Documentation](Documentation)  
 [Release Notes](Release Notes)  
+[Contributing](Contributing)  
 
 ### Getting Started
 * [Installation](Installation)
