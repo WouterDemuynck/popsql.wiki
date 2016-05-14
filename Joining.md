@@ -1,4 +1,5 @@
 By using the `Join`, `LeftJoin`, `InnerJoin` or `RightJoin` methods you can join tables like you would when writing SQL.  
+  
 For example, the following code will generate a SQL snippet to select a blog post and its comments.
 ```csharp
 var sql = Sql
