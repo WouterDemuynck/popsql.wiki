@@ -1,3 +1,5 @@
+In this quick tour we will guide you through the basics of Popsql using some basic examples. This is an ideal starting point if you want to dive right in.
+
 ## Prerequisites
 The `Popsql.dll` assembly is referenced from your project using [NuGet](https://www.nuget.org/packages/popsql/). Please refer to the [Installation](Installation) page for instructions.
 
