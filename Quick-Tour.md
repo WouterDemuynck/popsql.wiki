@@ -1,5 +1,6 @@
-In this quick tour we will guide you through the basics of Popsql using some basic examples. This is an ideal starting point if you want to dive right in.
-
+In this quick tour we will guide you through the basics of Popsql using some basic examples. This is an ideal starting point if you want to dive right in.  
+  
+In this quick tour, we will use the commonly understood example of a blogging database with the most basic tables: 'Post' for blog posts, 'Comment' for user comments, etc.  
 ## Prerequisites
 The `Popsql.dll` assembly is referenced from your project using [NuGet](https://www.nuget.org/packages/popsql/). Please refer to the [Installation](Installation) page for instructions.
 
@@ -18,7 +19,7 @@ using Popsql;
 ```
 
 ## Writing SELECT Statements
-The most common operation with Popsql is creating ``SELECT`` queries for database operations. In this quick tour, we will use the commonly understood example of a blogging database with the most basic tables: 'Post' for blog posts, 'Comment' for user comments, etc.  
+The most common operation with Popsql is creating ``SELECT`` queries for database operations.  
   
 In Popsql, every statement starts from one of the builder methods on the `Sql` class. From that point on, a fluent API helps you to build up your SQL statement like you would actually write SQL.
   
