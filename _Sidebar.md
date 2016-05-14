@@ -7,7 +7,7 @@
 * [Quick Tour](Quick Tour)
 
 ### Advanced Topics
-* [Joins](Joins)
+* [Joining](Joining)
 * [Sorting](Sorting)
 * [Grouping](Grouping)
 * [Subqueries](Subqueries)
