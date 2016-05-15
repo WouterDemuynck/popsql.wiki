@@ -15,3 +15,4 @@
 * [Grouping](Grouping)
 * [Subqueries](Subqueries)
 * [Multi-row Insert](Multi-row Insert)
+* [Using Parameters](Using Parameters)
