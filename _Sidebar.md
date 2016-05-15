@@ -6,12 +6,12 @@
 ### Getting Started
 * [Installation](Installation)
 * [Quick Tour](Quick Tour)
+* [Generating SQL](Generating SQL)
+* [Generating Commands](Generating Commands)
 
 ### Advanced Topics
 * [Joining](Joining)
 * [Sorting](Sorting)
 * [Grouping](Grouping)
 * [Subqueries](Subqueries)
-* [Expressions](Expressions)
 * [Multi-row Insert](Multi-row Insert)
-* [ADO.NET Commands](ADO.NET Commands)
