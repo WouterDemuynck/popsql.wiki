@@ -13,3 +13,16 @@ using (var connection = CreateDbConnection())
     // Execute the command and do something awesome!
 }
 ```
+Popsql also supports creating an `IDbCommand` directly from an `IDbConnection` object using the `CreateCommand` extension method:
+```csharp
+using (var connection = CreateDbConnection())
+{
+    var query = Sql
+        .Select("Id", "Title", "Content", "CreatedBy", "CreatedOn")
+        .From("Post")
+        .Where(SqlExpression.Id, "Id" + (SqlConstant)42);
+    var command = connection.CreateCommand(query);
+    
+    // Execute the command and do something awesome!
+}
+```
