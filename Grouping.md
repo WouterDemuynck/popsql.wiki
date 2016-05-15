@@ -24,5 +24,6 @@ var sql = Sql
 ```
 Which results in the following query:
 ```sql
-SELECT [p].[Age], COUNT([p].[Id]) AS [Count] FROM [Profile] [p] GROUP BY ([p].[Age]) HAVING [p].[Age] >= 18
+SELECT [p].[Age], COUNT([p].[Id]) AS [Count] FROM [Profile] [p] 
+GROUP BY ([p].[Age]) HAVING [p].[Age] >= 18
 ```
