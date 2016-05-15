@@ -11,7 +11,8 @@ var sql = Sql
 ```
 Which results in the following SQL statement:
 ```sql
-SELECT [Id], [Title], [CreatedBy], [CreatedOn] FROM [Post] ORDER BY [CreatedOn] DESC, [Title]
+SELECT [Id], [Title], [CreatedBy], [CreatedOn] FROM [Post] 
+ORDER BY [CreatedOn] DESC, [Title]
 ```
 
 The default sorting order is ascending, but you can sort in descending order by specifying `SqlSortOrder.Descending` in your call to the `OrderBy` method.
