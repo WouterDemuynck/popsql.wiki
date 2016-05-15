@@ -26,3 +26,4 @@ using (var connection = CreateDbConnection())
     // Execute the command and do something awesome!
 }
 ```
+Any `SqlParameter` expression tree nodes will be converted to `IDataParameter` objects complete with value and added to the resulting command.
