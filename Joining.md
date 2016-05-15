@@ -5,7 +5,7 @@ For example, the following code will generate a SQL snippet to select a blog pos
 var sql = Sql
     .Select(p + "Id", p + "Title", c + "Comment", c + "CreatedBy", c + "CreatedOn")
     .From(p)
-    .LeftJoin(c, SqlExpression.Equal(c + "PostId", p + "Id"))
+    .LeftJoin(c).On(SqlExpression.Equal(c + "PostId", p + "Id"))
     .Where(SqlExpression.Equal(p + "Id", 42))
     .ToSql();
 ```
@@ -13,7 +13,6 @@ And the output of this code will be:
 ```sql
 SELECT [p].[Id], [p].[Title], [c].[Comment], [c].[CreatedBy], [c].[CreatedOn] 
 FROM [Post] [p] 
-LEFT JOIN [Comment] [c] 
-ON [c].[PostId] = [p].[Id] 
+LEFT JOIN [Comment] [c] ON [c].[PostId] = [p].[Id] 
 WHERE [p].[Id] = 42
 ```
