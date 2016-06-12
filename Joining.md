@@ -5,7 +5,8 @@ For example, the following code will generate a SQL snippet to select a blog pos
 var sql = Sql
     .Select(p + "Id", p + "Title", c + "Comment", c + "CreatedBy", c + "CreatedOn")
     .From(p)
-    .LeftJoin(c).On(SqlExpression.Equal(c + "PostId", p + "Id"))
+    .LeftJoin(c)
+    .On(SqlExpression.Equal(c + "PostId", p + "Id"))
     .Where(SqlExpression.Equal(p + "Id", 42))
     .ToSql();
 ```
