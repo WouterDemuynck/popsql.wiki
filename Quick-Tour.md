@@ -1,6 +1,6 @@
 In this quick tour we will guide you through the basics of Popsql using some basic examples. This is an ideal starting point if you want to dive right in.  
   
-Throughout this tutorial, we will use the commonly understood example of a blogging database with the most basic tables: `Post` for blog posts, `Comment' for user comments, `User` for users, etc.  
+Throughout this tutorial, we will use the commonly understood example of a blogging database with the most basic tables: `Post` for blog posts, `Comment` for user comments, `User` for users, etc.  
 ## Prerequisites
 The `Popsql.dll` assembly is referenced from your project using [NuGet](https://www.nuget.org/packages/popsql/). Please refer to the [Installation](Installation) page for instructions.
 
