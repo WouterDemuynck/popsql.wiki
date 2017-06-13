@@ -1,3 +1,5 @@
+*Please also see the [Releases](https://github.com/WouterDemuynck/popsql/releases) page for more detail.*
+
 ## Popsql v3.0
 * Reintroduced support for .NET Framework 4.5.2.
 * Introduced support for .NET Core by providing .NET Standard 1.6 support.
